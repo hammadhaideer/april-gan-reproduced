@@ -8,7 +8,7 @@
 - Revision: `f13b8a634e04f9fde8fa03db125b25af5695d8e1`
 - Official source archive SHA-256: `245fac5a1edcc4476b864523a48722eba275f6a040ec4ee65029ab99ea6699ba`
 
-This repository is a public GitHub fork, so the upstream history, vendored OpenCLIP implementation, figures, and official adapter checkpoints remain traceable to their original commits.
+This is a standalone reproduction repository assembled from the official source archive at the pinned revision above. The vendored OpenCLIP implementation, figures, and official adapter checkpoints retain their upstream license and provenance; the original README is preserved as `README_UPSTREAM.md`.
 
 ## Included APRIL-GAN adapters
 
