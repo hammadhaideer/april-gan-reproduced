@@ -1,0 +1,3 @@
+dataset,shot,n_images,auroc_px,f1_px,ap_px,aupro,auroc_sp,f1_sp,ap_sp,max_abs_paper_delta,status
+mvtec_ad,0,1725,87.6,43.3,40.8,44.0,86.1,90.5,93.5,0.1,PASS
+visa,0,2162,94.2,32.3,25.8,86.6,77.6,78.6,80.9,0.5,PASS

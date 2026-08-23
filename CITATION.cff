@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the original APRIL-GAN report when using this reproduction."
+title: "APRIL-GAN Zero-Shot Reproduction"
+type: software
+authors:
+  - family-names: "Haider"
+    given-names: "Hammad Ali"
+repository-code: "https://github.com/hammadhaideer/april-gan-reproduced"
+license: MIT
+date-released: 2026-08-23
+references:
+  - type: article
+    title: "A Zero-/Few-Shot Anomaly Classification and Segmentation Method for CVPR 2023 VAND Workshop Challenge Tracks 1&2: 1st Place on Zero-shot AD and 4th Place on Few-shot AD"
+    authors:
+      - family-names: "Chen"
+        given-names: "Xuhai"
+      - family-names: "Han"
+        given-names: "Yue"
+      - family-names: "Zhang"
+        given-names: "Jiangning"
+    year: 2023
+    url: "https://arxiv.org/abs/2305.17382"
