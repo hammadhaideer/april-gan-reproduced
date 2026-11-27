@@ -8,6 +8,10 @@ Verified reproduction of the official APRIL-GAN zero-shot anomaly classification
 - Official implementation: [ByChelsea/VAND-APRIL-GAN](https://github.com/ByChelsea/VAND-APRIL-GAN)
 - Preserved upstream revision: [`f13b8a6`](https://github.com/ByChelsea/VAND-APRIL-GAN/commit/f13b8a634e04f9fde8fa03db125b25af5695d8e1)
 
+## Contribution and provenance
+
+This is an independent reproduction of the original authors' method. The public additions include portable launch and parsing utilities, sanitized evaluation records, aggregate comparisons, and a documented pandas compatibility correction. The upstream implementation and inherited adapter checkpoints retain their original attribution; they are not presented as a new method by this repository's maintainer.
+
 ## Reproduction status
 
 The defined zero-shot scope is complete:
@@ -101,13 +105,15 @@ bash scripts/run_zero_shot.sh both 0
 
 Outputs are written under `outputs/zero_shot/`.
 
+The launch script uses Bash, `sha256sum`, and symbolic links; use a compatible Linux environment for the documented commands. For byte-level log verification on Windows, disable Git line-ending conversion when cloning (`git -c core.autocrlf=false clone https://github.com/hammadhaideer/april-gan-reproduced.git`). Preserve original artifact hashes.
+
 ## Verify without a GPU
 
 ```bash
 python scripts/verify_repository.py
 ```
 
-The verifier checks the aggregate values, paper deltas, 27 category records, raw-log checksums, inherited checkpoint sizes, pandas compatibility correction, private paths, and unexpected symlinks. GitHub Actions runs the same verification on every push and pull request.
+This checks archived artifacts, not a fresh model inference run. The verifier checks the aggregate values, paper deltas, 27 category records, raw-log checksums, inherited checkpoint sizes, pandas compatibility correction, private paths, and unexpected symlinks. GitHub Actions runs the same verification on every push and pull request.
 
 ## Compatibility correction
 
@@ -132,4 +138,4 @@ See [`docs/REPRODUCTION_PROTOCOL.md`](docs/REPRODUCTION_PROTOCOL.md), [`SOURCE_P
 
 ## License
 
-MIT, following the official repository.
+See the existing [MIT license](LICENSE), [source provenance](SOURCE_PROVENANCE.md), and preserved [upstream README](README_UPSTREAM.md). Preserve upstream copyright and license notices. Dataset and backbone checkpoint terms remain separate.
