@@ -1,5 +1,9 @@
 # APRIL-GAN Zero-Shot Reproduction
 
+<p align="center">
+  <img src="assets/reproduction-workflow.svg" alt="APRIL-GAN independent reproduction workflow" width="100%">
+</p>
+
 [![Verify reproduction](https://github.com/hammadhaideer/april-gan-reproduced/actions/workflows/verify.yml/badge.svg)](https://github.com/hammadhaideer/april-gan-reproduced/actions/workflows/verify.yml)
 
 Verified reproduction of the official APRIL-GAN zero-shot anomaly classification and segmentation protocol on MVTec-AD and VisA.
